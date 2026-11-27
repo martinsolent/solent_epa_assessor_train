@@ -5,23 +5,12 @@ parent: EPA AE1
 nav_order: 7
 ---
 
-# EPA AE1 Assessor Feedback Sheet
+# EPA AE1 Assessor Grader Sheet
 
-In this video, we walk through the Solent University End Point Assessment assessor feedback template for the BSc Digital and Technology Solutions Professional apprenticeship, with a focus on the AE1 project report, the presentation, and the Q&A section.
+The video explains how to use the grade sheet for the professional discussion element of the Digital and Technology Solutions apprenticeship. It shows how assessors enter step‑marked grades for each competency, how pass and distinction outcomes are calculated, and how the same marks also produce a numeric grade for the degree. It outlines that all pass criteria must be met, distinction requires higher‑level responses, and some competencies can only be awarded at pass level. The sheet then automatically works out the EPA result and the degree mark.
 
 <div style="position: relative; width: 100%; height: 0; padding-bottom: 56.25%">
 	<iframe src="https://solent.cloud.panopto.eu/Panopto/Pages/Embed.aspx?id=d913fa3c-a356-464d-89a8-b4a000ece5b0&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all" style="border: 1px solid #464646; position: absolute; top: 0; left: 0; width: 100%; height: 100%; box-sizing: border-box;" allowfullscreen allow="autoplay" aria-label="Panopto Embedded Video Player" aria-description="EPA AE1 - Assessor Feedback Sheet"></iframe>
 </div>
 
 <br>
-
-The grading tools help assessors:
-
-* Map evidence against criteria.
-* Apply grading rules consistently.
-* Record judgement decisions.
-* Calculate and verify outcomes.
-
-The grading process is designed to ensure all apprentices are assessed fairly against the same occupational standard.
-
-[All AE1 documents are in the EPA Assessor Pack](https://martinsolent.github.io/solent_epa_assessor_train/docs/epa_ae1/ae1_assessor_pack.html)
